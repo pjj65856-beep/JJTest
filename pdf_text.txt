@@ -1,0 +1,1110 @@
+Autonomic Blockade byPropranolol andAtropine to
+StudyIntrinsic Myocardial Function inMan
+ANTHONY D.JOSEandRocERR.TAYLOR
+FromtheHallstrom Institute ofCardiology, Sydney,Australia
+ABSTRACTBlockade ofcardiacautonomic nervous
+activity byanintravenous injection of0.2mg/kgpro-
+pranolol and0.04mg/kgatropine wasusedwithcardiac
+catheterization tostudyintrinsic cardiacfunction in47
+patients withnormalheartsandknowngradedmyo-
+cardialdisease.Afterblockade, significant hemodynamic
+abnormalities becameapparent atrestinthemajority
+ofpatients withknowndisease, manyofwhomhad
+normalcontrolfindings. Thisoccurred partlythrough a
+reduction inthenormalrangeofcardiacfunction atrest,
+andpartlythrough changes intheabnormalities as-
+sociated withdisease: afterblockade, diseased hearts
+hadnormalstrokevolumes, butbeatmoreslowly,and
+hadhigherleftventricular fillingpressures. Theheart
+rateafterblockade wasfixed;thiswasdefinedasthein-
+trinsicheartrate(IHR);itrangedfrom57to126beats/
+minindifferent patients. BoththeIHRandleftven-
+tricularend-diastolic pressure afterblockade weresensi-
+tivelyandquantitatively relatedtotheseverity ofmyo-
+cardialdisease. When,afterblockade, arterial pressure
+wasraisedbyangiotensin, theIHRwasunchanged;
+normalheartsmaintained theirstrokevolumeandin-
+creasedstrokework;diseased heartsmaintained stroke
+volumelesswellandstrokeworkwasunchanged orfell.
+Abnormal ventricular responses corresponded wellwith
+abnormal ventricular function atrest.
+Indifferent patients theIHRwassignificantly re-
+latedtoeachavailable indexofleftventricular function.
+Otherstudiesinanimals haveshownthattheIHRis
+closelyrelatedtointrinsic myocardial contractility in
+certainformsofexperimental heartfailure. Ananal-
+ogousrelationship existing between theIHRandmyo-
+cardialfunction inpatients withheartdiseaseissug-
+gestedastheexplanation fortheIHR/ventricular func-
+Thisworkwaspresented inparttoAnnualMeetings of
+theCardiac SocietyofAustralia inSydney, May1963(1),
+andinMelbourne, May1965(2),andtotheSymposium on
+Beta-Adrenergic Blockade, Buxton, England, November 1965
+(3).Received forpublication 14February 1969andinrevised
+form26June1969.tionrelationship inthisstudy.Ifso,theIHRmayprove
+valuable asanindexofmyocardial function inman,
+sinceitcanbemeasured simplyandsafelyinclinical
+practice.
+INTRODUCTION
+Methods fortheassessment ofabnormal myocardial
+function inmanmustforpractical reasonsdepend on
+comparisons ofcardiacperformance withnormalhearts
+studiedundersimilarconditions. Nonehassofarproved
+entirely satisfactory, eitherintheoryorinpractice.
+Severalmajordifficulties haveyettobeovercome: in-
+abilitytoequatetheeffectsofextracardiac stimulion
+cardiac performance indifferent individuals; inability'
+tomakeaccurate allowance fortheeffectsoncardiac
+performance ofalteredworkloads,musclehypertrophy
+andfibrosis, andchamber dilatation; andinability to
+describe musclecontractility inabsolute unitssuitable
+forcomparison indifferent individuals. Wehaveat-
+tempted inthisstudytoovercome thefirstofthese
+threedifficulties.
+Itisknownthatinanimals, cardiacperformance isreg-
+ulatedbyseparate intrinsic (ormyogenic) andex-
+trinsic(orneurohumoral) mechanisms (4),andthat
+normally thesetwosuperimpose, eachtending toob-
+scuretheother(5).Inman,therefore, although myo-
+cardial disease mustaffectprimarily theintrinsic
+properties ofcardiacmuscle, ithasnotbeenpossible
+tostudythesewithoutinterference fromextrinsic stim-
+uli.Theassumption thatextrinsic stimulihaveequal
+effectsoncardiacperformance indifferent patients must
+frequently beinerror.Thepatternofthesestimulinot
+onlyvarieswithpersonality andwithenvironmental
+factorsineachsubject, butalsodifferssystematically
+between normalsubjects andthosewithheartdisease.
+Reduction ofthenormalvagalinhibitory influence on
+theheartatrestwasshownmanyyearsago(6)and
+thereisconvincing evidence ofabnormally increased
+adrenergic activity inpatients withheartfailure(7).
+Measurements ofcardiacperformance madeintheab-
+ThejournalofClinicalInvestigation Volume 481969 2019
+
+senceofsuchextrinsic stimulishouldtherefore provide
+morecomparable dataindifferent individuals from
+whichtoassessventricular function.
+Thisapproach wasmadepracticable inmanbythe
+development ofthebeta-adrenergic blocking agentpro-
+pranolol (8),withwhichitwaspossible toinhibit
+adrenergic activity intheheartwithout atthesame
+timepreventing theregulation ofperipheral vascular
+resistance byalpha-adrenergic stimuli. Bygivinga
+singleintravenous injection ofpropranolol andatropine
+together insufficient doses,aperiodofautonomic block-
+adeoftheheartwasproduced, duringwhichitsper-
+formance couldbeassessed inrelation toitsprevailing
+fillingandejection pressures. Extensive trialswere
+madeofthefeasibility andsafetyofthisprocedure, both
+inanimalsandinman;itwasthenappliedduringleft
+heartcatheterization inselected patients withnormal
+heartsandknownmyocardial disease.Measurements of
+leftventricular performance weremadeatrestbefore
+andafterautonomic blockade; theleftventricular re-
+sponsetoanincrease inarterialpressure produced by
+-
+E
+(I)
+0
+.0
+w
+I-
+Er
+IL1601
+150.
+40.
+130
+20
+00angiotensin wasthenmeasured, afterautonomic block-
+ade.
+Preliminary studies
+Tolerance topropranolol andatropine. Studies in
+patients during cardiac catheterization showed that
+theinclusion ofatropine withpropranolol prevented epi-
+sodesofcardiacdepression whichnotuncommonly fol-
+lowintravenous administration ofpropranolol alone(9).
+Wheninjectedslowlytogether, largedosesofbothdrugs
+werewelltolerated bythegreatmajority ofpatients,
+eveninthosewithadvanced heartdisease. Theonly
+exceptions werepatients withcongestive failureofre-
+centonset,withmarked venoushypertension, inwhom
+cardiac outputandarterial pressure fellabruptly, ap-
+parently fromsystemic venousdilatation.
+Thenoncardiac effectsofeachdrugalsoappeared less
+severewhenbothweregiventogether. Neitherurinary
+retention norbronchoconstriction occurred, eveninpa-
+tientspredisposed tothem.Dryness ofthemouthand
+visualblurring werecommon, butrarelysevere.
+160
+50
+140
+130-
+E
+Co0
+0).0
+w
+I-
+I-Er-
+w2:
+0.05 0.10 0.15 0.20 0.25
+DOSEOFPROPRANOLOL (mg/kg)-BeforePropronolol
+9--AfterPropronolol
+0.01- 0.02 0.03 0.04 0.05
+DOSEOFATROPINE (mg/kg)
+FIGURE1Serialmeasurements ofheartratein36patients, each3minafterincremental doses
+ofatropine orpropranolol. In28casesatropine wasgivenfirst(solidlines),thecontrolrate
+risingtoaplateauwithincreasing doses(right); propranolol wasthengiven,theratefallingtoitsintrinsic level(left).Ineightpatients thisorderofadministration wasreversed
+(brokenlines).
+2020 A.D.JoseandR.R.Taylor
+
+Leftstellate
+stimuIation
+I
+II
+A
+I~~~~~~TT/
+A
+T I
+I TT
+I T. .- II~~~~I I.00000I~~~~~-se
+0 20 40 600 20Il
+40 60
+TIME AFTER INJECTION (minutes)
+FIGURE2Residual peak responses inheartrateandmyocardial contractile forcetorepeated
+beta-adrenergic stimulifor1hraftertheintravenous injection of0.2mg/kgpropranolol insix
+anesthetized atropinized dogs.Left: responses tostimulation oftheleftstellateganglion;
+right: responses tosingleintravenous injections ofisoproterenol. Plottedpoints aremean
+valuesoftheresponse insixanimals, expressed aspercentages ofthecontrol response before
+propranolol, withlimitsof1SE.
+Doses. 36patients werestudied toassessthedosesof
+eachdrugrequired toblockautonomic influence onthe
+heartrate(HR) atrest.Ineachpatient, onedrug was
+givenfirstalone,insmallintravenous dosesrepeated at
+3-minintervals untilthere was nofurther change in
+HR;thentheseconddrug wasgiveninthesame man-
+neruntilautonomic blockade wascomplete. HRwasre-
+corded overthelast30secofeach3mininterval (Fig.
+1).Atropine wasgivenfirstin28patients (solidlines),
+andpropranolol firstin8(broken lines).
+Eachofthefirstfourdosesofatropine 0.01 mg/kg
+causeddiminishing butstatistically significant risesin
+HR(Fig.1,right).Thefourthdosecaused anaverage
+change of+0.8/min (P<0.01).Afifthdosegivenin
+15patients caused nofurther change (P>0.5).
+Eachofthefirstfourdosesofpropranolol 0.05mg/kg
+caused asignificant fallinHR(Fig.1,left).The
+fourthdosecaused anaverage change of-0.3/min
+(P<0.01).Afifthdosegivenin22patients caused
+nofurtherchange (P>0.6).
+Reversal oftheorderofadministration ofthedrugs
+didnotinfluence thepattern ofHRchanges inthe
+study.Norwasthisinfluenced bythepresence orab-
+senceofheartdiseaseindifferent patients. Itwascon-
+cludedthatasingleinjection containing 0.04mg/kgatropine and0.2mg/kgpropranolol wouldeffectively
+blockautonomic influence ontheresting HRinman.
+"Direct" cardiaceffectofpropranolol. In10patients
+undergoing cardiaccatheterization, 0.04mg/kgatropine
+and0.2mg/kgpropranolol weregiventoinhibitauto-
+nomicactivity. Thenmeasurements ofcardiac per-
+formance weremadebeforeandafterinjection ofa
+further 0.2mg/kgpropranolol. There were nosignifi-
+cantchanges inHR,intracardiac pressures, orcardiac
+output, showing thatinthisdosepropranolol hadno
+effect oncardiacfunction whenbeta-adrenergic activity
+wasalready blocked.
+Extentandduration ofblockade. Theefficiency of0.2
+mg/kgpropranolol inblocking thecardiac responses to
+sympathetic stimuli wasstudied further insixdogsun-
+derpentobarbital anesthesia. Myocardial contractile
+force(CF) wasmeasured fromtherightventricle bya
+Walton-Brodie strain-gauge arch(10),andHRwasre-
+corded. Atropine 0.2mg/kg wasgivenat15-min in-
+tervals toeliminate vagalresponses. Twoformsofsym-
+pathetic stimuli wereused: 10-secperiods ofstimulation
+ofthedecentralized leftstellate ganglion (by2-msec
+pulsesofjustsupramaximal voltage at20/sec), andin-
+travenous injections of0.4/Lg/kgisoproterenol. Inthe
+control periodbeforepropranolol thesestimuli caused
+Intrinsic Myocardial Function inMan 202160
+LU
+tn
+z
+0
+al
+L/)
+LUJ
+40-
+0
+z
+0
+U
+U-
+20-
+LU
+zLu
+us
+oeCL
+0Isoprote renoI
+Injection
+T
+ 1TT LHR T
+T -- i
+S .-*---___I
+,t.,JAR-.0 .-.-
+
+
+average increases inCFof125%and110%respec-
+tively,andinHRof20/minand46/min.Thesamestim-
+uliwereapplied atintervals foranhouraftertheintra-
+venousinjection of0.2mg/kgpropranolol, withthere-
+sultsshowninFig.2.
+Responses tonervous andtohumoral stimuliwere
+almostequallyinhibited. Within2minoftheinjection,
+CFresponses werereduced toanaverage of10%of
+theircontrolvalues(SD5%),andHRresponses toless
+than1%.Somerecovery wasevidentafter10min,and
+thelaterresultssuggested afunctional half-life forpro-
+pranolol ofapproximately 100min.
+Theseresults wereconsistent withprevious studies
+inanimals(8),andwithsimilarbutlessdirectobser-
+vationsinman.Thesympathetic stimuliusedherewere
+intense,andproduced near-maximal inotropic responses
+fromthemyocardium. Becausepropranolol isacom-
+petitiveblocking agent,theresultssuggestthatweakerstimuli occurring undernatural conditions wouldbe
+completely blocked forpractical purposes, foratleast
+10-20minafteraninjection of0.2mg/kgpropranolol.
+METHODS
+Patients werestudiedfasting,lightlysedatedwithoralpento-
+barbital 50or100mg.Underlocalanaesthesia, a17-gauge
+Rosstransseptal puncture needlewasintroduced fromthe
+longsaphenous veintotheleftatrium, andapolythene
+catheter passedthrough itforaccesstotheleftventricle.
+An18-gauge Cournand needlewasplacedintheleftbrachial
+artery,andapolythene catheter passedpercutaneously from
+anarmveintotherightatrium.
+Control measurements weremadeoftheleftheartand
+arterialpressures, heartrate,andcardiacoutput.Amixture
+of0.04mg/kgatropine sulfateand0.2mg/kgpropranolol
+hydrochloride inavolumeof20mlwastheninjected into
+therightatriumover2-3min.5minaftertheendofthis
+injection, thehemodynamic measurements wererepeated.
+Angiotensin II(Hypertensin, Ciba)wastheninfusedinto
+therightatriumataratecautiously increased toproduce
+TABLE I
+MeanHemodynamic Measurements (4SEM) inPatientsSeparated According to
+Functional ClassandtoNatureofDisease
+ClassIpatients ClassIIpatients ClassIIIandIVpatients
+Normal
+subjects NVD* AS$ NVD* AST NVD* AS:
+No.ofpatients 13 23 8 8 7 6
+Age,yr 25(±4) 40 28 47(±4) 47(±2) 50(±2) 51(±5)
+Bodywt,kg 62(±4) 61 66 65(±5) 68(±3) 67(±4) 73(±2)
+A75(±4) 6073 84(+,8) 72(±7) 89(±3) 64(+4)
+HR,beats/min B107(±2) 99105 89(±4) 86(+5) 79(±2) 75(46)
+C107(±3) 99107 91(±5) 85(±4) 79(±3) 76(±5)
+A50(±t3) 6156 40(±4) 43(±2) 32(±4) 46(±3)
+SV,ml/m2 B33(±2) 34 36 31(±3) 33(±2) 28(±3) 38(42)
+C35(i2) 3537 25(i3) 33(±2) 22(±2) 34(±2)
+A3.6(±0.2) 3.64.0 3.2(±0.1) 3.1(±-0.4) 2.8(±0.3) 2.9(±0.3)
+CI,liters/min perm2B3.5(+0.2) 3.43.8 2.7(±0.2) 2.8(±0.2) 2.2(+0.2) 2.8(±0.1)
+C3.7(±0.2) 3.53.9 2.2(+0.2) 2.8(±0.2) 1.7(±0.1) 2.6(±0.1)
+A10(±2) 1319 10(±2) 18(±4) 20(43) 24(±3)
+IVEDP, mmHgB6(±0.5) 614 13(±1) 15(±3) 20(±2) 19(±2)
+C9(±0.6) 1019 21(±2) 21(±43) 26(±2) 28(43)
+A88(±3) 9396 91(±5) 84(46) 108(±7) 81(±3)
+MAP,mmHg B97(±4) 9799 90(±6) 78(±11) 97(±8) 83(±6)
+C122(±5) 121127 117(±8) 105(±9) 108(±8) 102(±4)
+A57(±4) 74119 49(±7) 100(+6) 38(+6) 105(±7)
+ILVSW,gm/M2 B43(±3) 4269 36(±5) 71(±4) 30(45) 84(±8)
+C58(i4) 5492 36(±6) 76(±4) 25(43) 85(±8)
+LVSEP, msec A280(±10) 300330 250(±15) 380(420) 230(±15) 380(±15)
+B250(+5) 270310 250(±10) 340(415) 210(±5) 360(±10)
+Measurements weremadeinthecontrolstate(A),atrestafterautonomic blockade (B),andduringangiotensin infusion after
+blockade (C).
+*Nonvalvular heartdisease.
+tAorticstenosis.
+2022 A.D.JoseandR.R.Taylor
+
+ariseof25-30mmHginthemeanarterialpressure, orless
+iftheleftatrialpressure roseunusually. Thefinalinfusion
+ratevariedbetween 0.012and0.025mg/kgpermin;itwas
+slightlyhigherinclassIIIandIVpatients, inwhomthe
+arterialpressure riseobtained wasslightlylower(TableI).Afterconstant infusion ofangiotensin for3min,athirdset
+ofhemodynamic measurements wasmade,completing the
+study.
+Allsubjects werecloselyobserved for2hrafterthe
+procedure. Therewas,however, noevidence ofincreased
+cardiac orcirculatory failureduringthisperiod.Nopatient
+required specialaftercare, andtherewerenocomplications,
+immediate ordelayed.
+Pressures wererecorded withStatham P-23gtransducers.
+Cardiac outputwasmeasured bythedye-dilution method,injecting Indocyanine greenintotheleftatriumandrecord-
+ingitsconcentration inblooddrawnat0.7ml/secfromthe
+brachial arterythrough aGilford desitometer whichwas
+calibrated byapooledsamplemethoddescribed indetail
+elsewhere (11).Duplicate measurements afewminutes apart
+in26otherpatients overtheperiodofthisstudyshowed
+standard deviations ofcardiacoutputof±6%,andofstroke
+volumeof+4%.
+Allflowmeasurements andderivedvalueswerecorrected
+forthebodysurfacearea.Strokeworkwascalculated asthe
+product ofstrokevolume andthedifference between mean
+arterialandleftventricular end-diastolic pressures, expressed
+inabsolute units;inpatients withaorticstenosis, themean
+leftventricular pressure duringejection wassubstituted
+forthemeanarterial pressure. Theleftventricular systolic
+ejection periodwasmeasured fromthebrachial arterypres-
+surepulse,recorded at50mm/sec paperspeed(12);
+opportunity aroseon20occasions tocompare thismeasure-
+mentwithonemadesimultaneously fromthecentralaortic
+pressure pulse,andacloseagreement wasfound.Asde-
+scribedlater,theintrinsic heartratewasdefinedastheheart
+ratepresent 5minaftertheinjection ofpropranolol and
+atropine.
+Thefollowing abbreviations havebeenused:HR=heart
+rateinbeats/min; SV=stroke volumeinml/m2BSA;CI
+=cardiacindexinliters/min perm2BSA; LVSW =left
+ventricular strokeworking-m/m2 BSA;LVEDP =left
+ventricular end-diastolic pressure inmmHg;LVSEP =
+leftventricular systolicejection periodinmsec;LVMER
+=leftventricular meanejection rateinml/m2BSA persec;
+MAP=meanarterial pressure inmmHg;andIHR-
+intrinsic heartrateinbeats/min.
+Patient material. 47selected subjectsconsented to
+undergo thestudyafteritwasfullyexplained.
+13subjects wereconsidered tohavenormalcardiac func-
+tion.Therewasnocardiovascular abnormality innine,
+whereas fourhadsystolicejection murmurs associated with
+trivialcongenital abnormalities ofthepulmonic valve.They
+wereallasymptomatic, hadnormalEKGandradiologic
+findings, andwerereceiving nomedication.
+17patients hadnonvalvular heartdisease(NVD). Theyallhadknownmyocardial disease, whichwasischemic in
+five,butofuncertain causeintheremainder. Itwasasso-
+ciatedwithpregnancy inone,withmultiplepulmonary emboli
+inone,withidiopathic ventricular hypertrophy intwo,with
+alcoholism inone,withmyelomatosis inone,withhemo-
+chromatosis inone,andwithendocardial fibrosis inone.
+Noetiologic factors wererecognized intheremaining four.
+Thesepatients werechosenonlyiftheircardiacdisability
+couldbeclearlydefinedandwhollyattributed tomyocardial
+dysfunction, sothatitwouldserveasanindextotheseverity
+oftheirmyocardial disease.UsingtheAmerican HeartAsso-ciationcriteria, twowereinfunctional classI,eightinclass
+II,fiveinclassIII,andtwoinclassIV.Atthetimeof
+study,fourwerereceiving nomedication, threewereon
+digitalis only,andtenwereonbothdigitalis anddiuretics.
+Allwereinsinusrhythm, andnonehadclinically significant
+mitralincompetence.
+Afurther 17patients hadpureaorticvalvestenosis of
+moderate orseveregradebyclinical andhemodynamic
+criteria. Exceptforthepresence ofthisvalvelesion,their
+selection andclassification weremadeonthesamegrounds
+asintheprevious group.Threewereinfunctional classI,
+eightinclassII,andsixinclassIII.Sevenwereonno
+therapy, fourondigitalis only,andsixondigitalis and
+diuretics.
+Thesethreepatientgroupsaresummarized inTableI.'
+RESULTS
+Theresultsobtained indifferent patientgroupsaresum-
+marized inTableI.'InFig.4areshowntheindividual
+hemodynamic measurements atrestbeforeandafter
+autonomic blockade.
+Control measurements. Theseweresimilartothefind-
+ingsinmanyprevious studies(e.g.,13,14).Innormal
+subjects therewasarelatively widerangeofcardiac
+performance atrest(Fig.4).Patients withincreasingly
+severemyocardial disease, asjudgedfromtheirdisa-
+bility,tendedtohaveaprogressivly higherLVEDP, a
+lowerSVandCI,andaslightlyhigherHRthannormal.
+Notallsuchpatients showed thesefeatures, however,
+andtherewasconsiderable overlap inallmeasurements,
+evenbetween classIIIpatients andnormal subjects
+(Fig.4).
+Effectofautonomic blockade oncardiac function.
+Within 3-5minaftertheinjection ofpropranolol and
+atropine, anewsteadystateofthecirculation was
+reached, asfarascouldbejudged fromthelevelsof
+HR,leftatrialpressure, andarterial pressure. The
+changes incardiacfunction fromthecontrol statepro-
+videdameasure oftheneteffectofextrinsic stimuli on
+theheartbeforeblockade. Themeanchanges observed in
+eachpatientclassareshowninFig.3.
+Innormalsubjects, theHRroseuniformly, themean
+valueincreasing by43%.Thisfinding wasconsistent
+withtheknownexcessofvagaloversympathetic in-
+fluenceontheHRatrest(15).Inpatients within-
+creasingly severemyocardial disease, thisriseinHR
+onautonomic blockade became progressively smaller.
+InclassIIpatients themeanchangewas+12%,and
+inclassesIIIandIV+0.2%(Fig.3).Fourpatients
+inclassIIandseveninclassesIIIandIVshowedfalls
+inHRratherthanrises;thelargestofthesewas15%.
+Therewas,therefore, progressively lessdominance of
+vagaloversympathetic influence ontheHRatrestwith
+increasing severity ofmyocardial disease,withareversal
+1Copiesoftablescontaining bothclinicaldetailsandhemo-
+dynamic measurements ineachofthe47patients areavailable
+fromtheauthors.
+Intrinsic Myocardial Function inMan2023
+
+ofthisnormalrelationship insomepatients. There-theticactivity. Itisknown,however, thatinpatients
+sultsdidnotshowwhether thesechanges werecaused withchronicheartdisease,thenormalvagalinhibitory
+byareduction ofvagalorbyanincrease ofsympa- influence onHRisfrequently reduced (6),andquanti-
+I
+w
+z
+I
+z
+U
+w0wa.y40%
+20%
+>-20%W1Normals
+wIClI
+_-ECl2 Cl3,4
+20%1
+-20%
+0
+-LJ
+20%
+-20%
+-40/
+FIGURE3Themeaneffectsofautonomic blockade oncardiacfunction atrestin
+patients ofdifferent functional class.Eachbarrepresents themeanpercentage change
+inthatmeasurement fromthecontrolstudytothataftertheinjection ofpropranololandatropine.
+4024 A.D.JoseandR.R.Taylor05 P- - a r- --a 9 16-!Pmm..
+
+tatively thechanges described wouldbesufficient to
+account forthepresentfindings without supposing that
+sympathetic activity wasincreased.
+Despite thesechanges inHR,cardiac outputandar-
+terialpressure werelittleaffected byautonomic block-
+adeinanypatientgroup(Fig.3).Therewerenosig-
+nificantchanges inCIinnormalorclassIpatients, and
+therewerefallsaveraging 13%and12%inclassIIand
+classesIIIandIVrespectively. Fourindividuals were
+exceptional inshowing fallsinCIof20-30%; theseall
+appeared toresultfromsystemic venousdilatation; in
+eachcase,themeanpressures inbothatriawereunusu-
+allyhighinthecontrolstudyandtheyfellsignificantly
+afterpropranolol andatropine; thisreduced thestroke
+volume without evidence ofdepression ofmyocardial
+contractility.
+Inmostsubjects, thesignificant riseinHRwasas-
+sociated withafall-inSVandinLVEDP, andprevented
+anyassessment ofthedirectinotropic effectofautonomic
+blockade. Inthosepatients whoseHRremained con-
+stant,however, thechanging relationships between
+LVSW andLVEDP commonly gaveevidence ofasmall
+negative inotropic change. Innopatientwasthereevi-
+denceofamajordepression ofmyocardial function.
+Cardiac performance afterautonomic blockade. The
+atrialandventricular complexes oftheEKGremained
+unchanged fromthecontrol study.Sinusarrhythmia
+however, wasabsent,andoccasional ventricular ectopic
+beatspresentbeforeblockade in12patients weretotally
+abolished in11.
+Inallpatients, theHRhadreached asteadylevel
+within5minoftheinjection ofpropranolol andatropine.
+Overthenext20-30min,therewerenospontaneous
+HRchanges, norweresignificant changes provoked by
+emotional orpainful stimuli, bylightsupineexercise,
+orbyraisingthearterial pressure withangiotensin.
+Thisvalueofthesinusheartratemeasured 5minafter
+autonomic blockade wasdefined astheintrinsic heart
+rate(IHR). Thisintrinsic ratewascharacteristically
+fastinnormalsubjects, andprogressivly slowerinpa-
+tientswithmyocardial disease (Fig.4).Thehighest
+valuewas126/min ina17yroldnormalboy,andthe
+lowest57/minina62yroldwomanwithaorticsteno-
+sisandclassIIIdisability. Innormalsubjects themean
+IHRwas107.5/min (SD9.3);inclassIpatients the
+meanvaluewas102.4/min; inclassIIpatients themean
+of87.6/min wassignificantly belowthatinnormal
+subjects (P<0.001); andinclassIIIandIVpatients
+themeanof77.3/min wassignificantly belowthatin
+classII(P<0.005). Inpatients withaorticstenosis,
+although thecontrol HRwassomewhat lowerthanin
+otherequallydisabled patients (Fig.4),therewasno
+corresponding difference intheIHR.Mostofthechanges inventricular performance in
+normalsubjects afterautonomic blockade couldbeat-
+tributed tothefasterheartrate;theSV,LVSEP, and
+LVEDP werealllowerthaninthecontrol study,
+whereas theCIwasunchanged. Therewas,inaddition,
+areduction inthescatterofcertainparameters ofcardiac
+performance innormal subjects: notably inLVEDP
+(rangeincontrolstudy4-15mmHg,afterblockade 3-
+8mmHg,variance ratioF=2.62,P<0.05),in
+LVSEP (F=3.30,P<0.05),inSV(F=2.60,P<
+0.05),andtoalesserextentinHR(F=2.25,P>
+0.05).
+Inpatients withmyocardial disease, theabnormalities
+ofcardiac performance afterautonomic blockade dif-
+feredqualitatively fromthosepresent inthecontrol
+study(Fig.4).Asdescribed abovetheIHRwaspro-
+gressivly slowerinthepresence ofincreasingly severe
+disease. TheSV,insteadoffallingwithincreasing dis-
+easeasinthecontrolstudy,becamealmostequalindif-
+ferentclassesofpatient; individual valuessignificantly
+belowthemeanof33ml/m2innormalsubjects oc-
+curredonlyinthosefewpatients already described in
+whomautonomic blockade apparently causedsystemic
+venousdilatation. Intheabsence ofaorticstenosis, the
+LVSEP afterblockade wasalsoequalindifferent
+classesofpatient; again,lowervaluesthanthemean
+of250msecinnormalsubjects occurred onlyinthose
+patients whoseSVwasalsolow.TheLVMER, ob-
+tainedbydividing theSVbytheLVSEP, wastherefore
+evenmorecloselyequalindifferent patient classes,
+averaging 131ml/m2persecinnormalsubjects, 126
+ml/m2persecinclassI,123ml/m'persecinclassII,
+and132ml/m'persecinclassesIIIandIV.Inthepres-
+enceofaorticstenosis theLVSEP wasprolonged and
+theLVMER reduced, bothroughly inproportion tothe
+severity ofthevalvular obstruction.
+Theassessment ofabnormal ventricular function.
+Afterautonomic blockade, patients withmyocardial dis-
+easeweredistinguished fromnormalbythepresence of
+aslowerHR,higherLVEDP, andlowerCI(Fig.4).
+Usingtheirgradesofdisability asanindexofleftven-
+tricularfunction, themeasurements ofHRandLVEDP
+afterblockade bothidentified patients withdepressed
+ventricular function moreclearlythandidanymea-
+surements madeinthecontrolstudy.The95%limits
+ofLVEDP innormal subjects afterblockade were
+5.8±3.4mmHg.Bythiscriterion alone,abnormal ven-
+tricular function wasidentified intwooutoffiveclass
+Ipatients, in11outof16classIIpatients. andinall
+13classIIIandIVpatients. The95%limitsofthe
+IHRinnormalsubjects were107.5±18.6/min; bythis
+measurement alone,abnormal function waspresent in
+noneoftheclassIpatients, in10outof16classII
+patients, andin11outof13inclassesIIIandIV.
+Intrinsic Myocardial Function inMan 2025
+
+CLASS
+N 1 2 3 4
+0
+0
+0oo180
+00
+0
+Iitiw9o..* M
+8 .
+* 0
+0CLASS
+N 1 2 3 4
+0
+0
+8
+ a0 ~ ~ ~w.+A 0
+0~~~~8 o I.
+.P.
+0
+0
+0~~~~~~~~~0
+1{D~~~~~~~~tt j~~~I4 r 10~o +
+ 0 80~~~~~~~~~~~~~~~~0
+o 0A e
+0
+ :1 so
+*0~~~~~~ 0 0 0
+*0 0 0
+0~~~~~~~~~~~~~~~~
+CONTROL AUTONOMIC BLOCKADE
+FIGURE4.
+2026 A.D.JoseandR.R.Taylor130
+ILl
+I.-<.C
+ccE
+<YaQM
+I110-
+90-
+70-
+50-
+xSMUJ
+ZE
+C
+0--
+°E->~Ey11
+uj9
+24
+44
+CLCN
+aXI
+_"E245-
+64
+44
+I
+
+EverypatientwithanIHRbelownormalalsohada
+raisedLVEDP, butfivepatients withraisedLVEDP
+measurements hadanormalIHR;threeofthesehad
+aorticstenosis.
+Nomeasurements madeinthecontrolstudy,taken
+eithersinglyorincombination, resulted inacompara-
+bledegreeofseparation ofthesepatientgroups(Fig.
+4).
+Theleftventricular response toincreased arterial
+pressure. Theinfusions ofangiotensin causedsustained
+risesinMAPwhichaveraged 24mmHginnormaland
+classIpatients, 25mmHginClassIIpatients, and15
+mmHginclassIIIandIVpatients. TheHRwas
+virtually unchanged duringtheinfusions; theabsolute
+changein47patients averaged 2.0/min (SD1.9),and
+wasrandom indirection. Themeanmeasurements of
+cardiacperformance indifferent patientclassesduring
+theinfusion aregiveninTableI.Theindividual re-
+lationships between LVSWandLVEDP attwolevels
+ofarterialpressure afterautonomic blockade areshown
+inFig.5,intheformof"ventricular function curves."
+Innormalsubjects therewasasmallbutuniform rise
+inSV(meanchange+6%,P<0.01);theLVEDP
+rosebyanaverage of3.7mmHg,andLVSW in-
+creasedbyanaverage of35%.Ineachnormalsubject,
+theLVSW/LVEDP relationship rosesteeply(open
+circles,Fig.5).
+Inpatients withnonvalvular disease, themean
+changes were:inclassIasmallriseinSV,ariseof
+3.5mmHginLVEDP, anda28%riseinLVSW: in
+classIIa19%fallinSV,ariseof8.2mmHgin
+LVEDP, andnochangeinLVSW; andinclassesIII
+andIVa22%fallinSV,ariseof6.3mmHgin
+LVEDP, anda19%fallinLVSW. Theindividual
+LVSW/LVEDP relationships inclassIIpatients
+(crosses, Fig.5)didnotdifferfromnormalintwo
+cases,butweremarkedly abnormal intheothersix,as
+theywereinallsevenclassIIIandIVpatients (closed
+circles,Fig.5).Fivepatients, allinclassesIIIandIV,
+showedfallsinLVSWgreaterthan10%.
+Comparable resultswereobtained inpatients with
+aorticstenosisthoughtherewaslessabnormality ofthe
+ventricular response thaninequally disabled patients
+withnonvalvular disease. Themeanchanges were:in
+classIasmallriseinSV,ariseof5.0mmHgin
+LVEDP, andariseof34%inLVSW; inclassIIno
+changeinSV,ariseof6.1mmHginLVEDP, anda
+riseof7%inLVSW; andinclassIIIafallof9%in
+SV,ariseof8.9mmHginLVEDP, andnochangein
+LVSW (TableI).Theindividual LVSW/LVEDP re-lationships areshowninFig.5(right): therewere
+risesinLVSWinallthreepatients inClassI,infour
+oftheeightinclassII,andinoneofthesixinclass
+III.Nopatientshowedasignificant fallinLVSW.
+Therewerenomeasurable changes inLVSEP inany
+patientduringtheperiodofincreased arterialpressure.
+SinceHRwasalsoconstant, itappeared therefore, that
+theventricular responses weredetermined solelyby
+operation oftheFrank-Starling mechanism. Itispos-
+sible,however, thatthesmallbutconsistent riseinSV
+seenineverynormalandclassIpatientrepresented a
+positive inotropic response toincreased ventricular
+afterload.
+Therelationship between theIHRandleftventricular
+function. Inthepatientschosenforthestudy,wecon-
+sideredthatabnormal leftventricular function couldbe
+assessed withreasonable accuracy fromtheircardiac
+symptoms. Theunexpected findingthattheIHRcor-
+relatedwellwithcardiacdisability (Fig.4)therefore
+raisedthepossibility thattheIHRwasinsomewayre-
+latedtoleftventricular function. Further analysis of
+thedatasupported this.
+Atrestafterautonomic blockade, striking correla-
+tionsappeared between theIHRandcertainparameters
+ofventricular function. TheCIwaspositively related
+totheIHR:CI=0.03IHR+0.36;(r=0.60,P<
+0.001). TheLVEDP wasnegatively related tothe
+IHR:LVEDP =-0.32 IHR+42;(r=0.71;P<
+0.001).Thequotient ofthesetwomeasurements wasstill
+moreclosely,thoughnotlinearly, relatedtotheIHR:
+Log(CI/LVEDP) =0.04IHR+2.1;(r=0.76,P<
+0.001).Intheabsence ofaorticstenosis, significant
+thoughlesscloserelationships werealsopresentbe-
+tweentheMAPandtheIHR,andbetween theLVmin-
+uteworkandtheIHR.Therewerenosignificant re-
+lationships between thesesamemeasurements inthe
+controlstudy.
+Theresponse toincreased arterial pressure provided
+anothertotallyindependent comparative measure ofleft
+ventricular function indifferent patients. Several in-
+dicesofthisresponse wereexamined, including the
+changeinSV,thechangeinSVperunitrisein
+LVEDP, andboththeabsolute andpercentage changes
+inLVSWperunitriseinLVEDP (useofapercentage
+changeinLVSWenabledpatients withaorticstenosis
+tobeincluded onthesamescaleasthosewithnon-
+valvular disease). Eachindexwasaboutequally ef-
+fectiveinseparating patients according totheirgrade
+ofdisability. Eachwasalsosignificantly correlated
+withtheIHR;twoexamples areshowngraphically in
+Intrinsic Myocardial Function inMan 2027FIGURE4.Individual hemodynamic measurements atrestinthecontrolstate(left)andafter
+autonomic blockade (right) in47patients according totheirfunctional class.N=normal
+subjects; opencircles=patientswithnonvalvular disease;closedcircles=patientswithaorticstenosis. Vertical barsindicate themeanvalueineachgroup,withlimitsof1SD.
+
+Fig.6,together withtheircalculated linearregression
+equations. Theindividual correlation coefficients were
+ofthesameorderofmagnitude asthosefoundforthe
+relationships between theIHRandcardiac perform-
+anceatrestafterautonomic blockade.
+Asaresultofourselection ofpatients, themoredis-
+abledpatients wereolderthanthenormalsubjects (Ta-
+bleI).Theabnormalities ofcardiacfunction described
+cannottherefore beascribed entirely totheeffectsof
+diseaseasdistinctfromage.Indeeditislikelythatboth
+processes contribute invariedproportion tomyocardial
+dysfunction inalladultpatientswithheartdisease. Asig-
+nificantrelationship existedbetween theIHRandage
+inthepresentdata,butallowance forthisbycovariance
+analysis stillleftsignificant differences inIHRbetween
+normalanddisabled patients. Moreover, therewasno
+significant agedifference between thepatients inclass
+IIandthoseinclassesIIIandIV,(P>0.2),although
+theirmeasurements ofIHRandofventricular function
+differedwidely.
+Complications. Thestudywascompletely without
+complication, fullyconfirming ourpreliminary findings
+inregardtothesafetyoftheadministration ofpro-
+pranolol andatropine together. Eveninpatients with
+faradvanced heartdisease,therewasnosignificant ad-
+verseeffectofautonomic blockade, provided onlythat
+patients withacutecongestion andmarkedly raised
+venouspressures wereexcluded. Thefoursuchpatients
+whowereincluded inthisstudyallshowedsignificant
+fallsincardiac outputafterblockade, although these
+werenotdangerous.
+N
+E
+E
+80.
+3:60-.
+u
+0
+40
+20.
+10 20DISCUSSION
+Thedosesofpropranolol andatropine employed here
+wereshowntoproduce aneffective temporary blockade
+ofautonomic activity intheheart,andthesefindings
+wereconsistent withprevious studies ofbothdrugs
+(8,16-18).Whether anyotheractionofthesedrugsin-
+fluenced ourresultsisnotknown,butappears unlikely.
+Atropine isthought tohavenodirecteffectonthemyo-
+cardium inman,eveninmassive doses(19).Although
+largedosesofpropranolol directly depress myocardial
+function (8,16),smallerbeta-adrenergic blocking doses
+havenodepressant effectinheartsalreadydeprived of
+adrenergic activity (20-22); ourpreliminary study
+confirmed thisinman.
+Autonomic blockade hadsystematically different ef-
+fectsoncardiac performance innormal anddiseased
+hearts(Fig.3).Although ofconsiderable interest, this
+findingwillnotbediscussed furthersinceitsinterpre-
+tationrequires separate knowledge ofthevagaland
+sympathetic components ofautonomic activity insuch
+patients, whichwasnotobtained inthisstudy.
+Cardiac function afterautonomic blockade wasof
+interestbothforitspossiblediagnostic value,andforits
+probable relevance tothefunction oftheheartafter
+surgical transplantation.
+Fordiagnostic purposes, autonomic blockade hadthe
+over-all effectofmagnifying differences incardiac
+performance atrestbeweennormalanddiseased hearts.
+Thevariability ofperformance innormalsubjects at
+restwassignificantly reduced. Also,because ofthe
+functional changes indifferent patients, thestrokevol-
+umebecame equalinnormal anddiseased hearts,
+N100
+E
+Ei80-
+6-0E
+0
+3so
+ui
+le
+as40o
+20
+30 40
+LVENDDIASTOLIC PRESSURE (mmHg)10 2'0 3A
+ILVENDDIASTOLIC PRESSURE (mm Hg)
+FIGuRE5Relationships between LVstrokeworkandLVend-diastolic pressure afterauto-
+nomicblockade beforeandduringtheinfusion ofangiotensin toincrease arterial pressure.
+Left:normalsubjects andpatients withnonvalvular disease;right:patients withaorticstenosis;
+opencircles:normalandclassIpatients; crosses: classIIpatients; closedcircles: classIII
+andIVpatients.
+2028 A.D.JoseandR.R.TaylorNONVALVULAR HEART DISEASE
+f l-,AORTIC STENOSIS
+A
+
+>ui
+I
+0
+I--
+.4
+44+10-
+0-
+-10-
++20
++10-
+ . . . ~~~~~~~.
+40 60 80 100 140
+INTRINSIC HEART RATE
+FIGURE6Therelationships in47patients between theintrin-
+sicheartrate(abscissa) andtwoindices oftheLVresponse
+toincreased arterial pressure afterautonomic blockade.
+Top:thechangeinstrokevolume (ml/m2 BSA); bottom:
+theratioofthepercentage change inLVstrokeworktothe
+absolute change inLVend-diastolic pressure. Symbols asin
+Fig.5;solidlinesarecalculated linearregression equations.
+whereas theheartrateandventricular end-diastolic pres-
+surebecame widely different (Fig.4).Asaresult,
+almost everypatient withknownmyocardial disease
+showed anabnormality ofeithertheIHR orLVEDP
+atrest.Thusthewellknownabilityofcardiac patients
+tomaintain normalhemodynamics atrest(13,14)was
+nolongerevident afterblockade. Thesignificance ofab-
+normalities intheIHRandLVEDP atrestwithregard
+toleftventricular function, wasconfirmed bythesub-
+sequent infusions ofangiotensin; abnormal angiotensin
+responses corresponded closely toabnormalities inthese
+measurements atrest;unliketheresultsobtained with
+angiotensin without priorautonomic blockade (23), no
+patientwithnormalhemodynamics atrestafterblock-
+adeshowed abnormal findings atthehigher arterial
+pressure. Allofthesefindings wereconsistent withthe
+concept thatindiseased heartsthebalance ofautonomic
+activity isdirected towardthemaintenance ofanormal
+cardiacperformance.
+Themostobvious feature ofcardiac function after
+autonomic blockade wasthefixedheartrate,atahigher
+levelinnormalthanindiseased hearts.Thecardiac out-
+putatrest,which wasgenerally higherinnormalthanindiseased hearts,wasvirtually thesamebeforeand
+afterblockade inallpatients provided thatvenous re-
+turnwasnotimpaired. Afterblockade, because heart
+rateisfixed,andextrinsic changes inmyocardial func-
+tioncannotoccur,theregulation ofcardiacoutputmust
+dependwhollyonstrokevolume changes inresponse
+toarterial andvenouspressure changes. Itisnotclear
+whyundertheseconditions, thestrokevolumeinnor-
+malanddiseased heartsbecame approximately equal
+afterblockade; eitherthiswasachancefinding, or
+perhaps inindividual patients therewassomerela-
+tionship between theleveloftheIHRandthelevelto
+whichthecardiacoutputwasregulated atrest.Equally
+without explanation wastheclosesimilarity oftheleft
+ventricular ejection periodinnormal anddiseased
+hearts(intheabsence ofaorticstenosis) ;interestingly,
+experimental heartfailureindogsafterautonomic block-
+adecausedprogressive fallsinmyocardial contractility
+andintrinsic rate,butdidnotchangetheduration of
+leftventricular contraction (10).
+Theresponse toangiotensin wasnotappreciably im-
+pairedafterautonomic blockade, ineithernormalordis-
+easedhearts.Quantitatively, therelationships between
+leftventricular strokeworkandend-diastolic pressure
+inthisstudywerequitesimilartothoseincomparable
+patients inthestudybyRossandBraunwald (23),who
+gaveangiotensin without priorautonomic blockade. It
+mightbeconcluded thatautonomic nervous activityhad
+nosignificant roleintheheart'sresponse toincreased
+arterial pressure. Thesameconclusion hasbeenreached
+indogswithsurgically denervated hearts(24).
+Therelationship foundbetween theIHRandleft
+ventricular function afterblockade mayhavegreatsig-
+nificance. Thishadnoquantitative resemblance tothe
+frequency-force relationship incardiacmuscle.Wehave
+foundnoprevious description ofanysuchrelationship in
+theliterature, norcouldthisbeexpected sincethein-
+trinsicproperties ofdiseased heartshavenotbeenstud-
+iedbefore. Inisolated hearts,however, spontaneous
+slowing andweakness commonly occurtogether during
+hypoxic ormechanical heartfailure(25,26),although
+thisphenomenon hasbeenobscured inmanystudiesby
+electrical pacingoftheheart.Inisolated atria,agents
+whichinhibitenergysynthesis inthemyocardium de-
+pressthespontaneous rateandcontractility inarela-
+tivelyconstant ratio(27,28).Andrecently, wehave
+shownthatindogsafterautonomic blockade, theIHR
+andventricular contractility aredepressed inaclose
+linearrelationship during acutefailureproduced by
+interference withenergysynthesis inthemyocardium
+(10,29).Acloserelationship therefore doesexistbe-
+tweentheIHRandmyocardial function underappropri-
+ateconditions inanimals. Intheabsence ofanyother
+knownconnection between thesetwofunctions, this
+Intrinsic Myocardial Function inMan 2029y.0.18x-18.03
+(r.0.603, P<0.001)
+0~~~~000
+'8°
+0~~~~~~~
+ 0'
+60 80 100 120
+y.0.29x-22.54 0
+(rV0.644, P<0.001) 0
+0
+0
+00,0
+00
+X<006
+0 a * X..X~ .X+juI
+
+appears tobethemostlikelyexplanation fortherela-
+tionship foundinmaninthisstudy.Quantitatively,
+thereisacloseresemblance between thetwo(10).The
+degreeofcorrelation between theIHRandleftven-
+tricular function inthisstudydidnotapproach that
+between theIHRandmyocardial contractility indogs,
+buttheindicesofventricular function available here
+wereallindirect, andareinfluenced bythesize,thick-
+ness,andworkloadoftheventricle aswellasbyits
+musclecontractility; closerrelationships withtheIHR
+couldnottherefore havebeenexpected. Moredirect
+indicesofmusclefunction werenotavailable fromour
+data.Therateofpressure riseintheventricle wasnot
+recorded withadequate fidelityforthispurpose, andven-
+tricular volume wasnotmeasured. Thepresent data
+therefore suggest, butdonotprove,thattheintrinsic
+rateisrelatedtothecontractility ofthemyocardium in
+patients withmyocardial disease. Preliminary serial
+measurements oftheintrinsic rateinpatients with
+activemyocardial disease(3)havesupported thissug-
+gestion.
+Theexistence ofsucharelationship wouldhavesig-
+nificance inatleasttwodirections: first,because the
+IHRcanbemeasured simply, safely,andquickly in
+clinicalpractice (3),itmayprovevaluable forthe
+assessment ofmyocardial function inman;andsec-
+ondly,studiesoftheanalogous relationship inanimals
+(29)mayhelptodetermine thenatureoftheabnor-
+malities inthefailingmyocardium inman.
+Thecontrast between thesafetyofautonomic block-
+adebypropranolol andatropine together, andtheknown
+risksofcardiacdepression bypropranolol alone(9,30)
+deserves somecomment. Threefactorswereobserved in
+thisstudytoaccount foritssafety:(a)theinclusion of
+atropine wtihpropranolol, whichavoided acuteunop-
+posedvagaldepression oftheheart;(b)theexclusion
+ofpatients withuntreated orseverecongestive failure,
+inwhomcardiacperformance fellafterblockade, ap-
+parently asaresultofvenousdilatation; and(c)the
+findingthateveninpatients withadvanced disease, the
+heartwasnotgreatlydependent onbetareceptor ac-
+tivityatrest.Additional related factors werethatthe
+heartappeared notably lesspronetoarrhythmias after
+blockade thanbefore, andthatonlyabriefperiodof
+blockade wasrequired, afterwhichifdesired theaction
+ofpropranolol couldrapidly bereversed byinjection
+ofisoproterenol. Thesafetyofautonomic blockade to
+measure theIHRhassincebeenamplyconfirmed in
+normal man(31)andincardiacpatients (3,andun-
+published data).
+ACKNOWLEDGMENTS
+Thisworkwassupported bytheNational HeartFoundation
+ofAustralia andbyG.D.SearleandCo.,England. Dr.
+Taylorheldaresearchfellowship fromSmithKlineandFrench(Australia), Ltd.Wearealsoindebted toImperial
+Chemical Industries, Ltd.,Cheshire, England forsupplies
+ofpropranolol (Inderal).
+REFERENCES
+1.Taylor,R.R.,andA.D.Jose.1963.Blockade ofmyo-
+cardialadrenergic receptors: anapproach topharma-
+cological isolation oftheheart.Proceedings ofthe
+Cardiac SocietyofAustralia. J.Hickie,editor.Sydney.
+30.(Abstr.)
+2.Jose,A.D.,D.Collison, andR.R.Taylor. 1966.The
+natureofmyocardial failureinman,studiedbyphar-
+macological isolation oftheheart.Australas. Ann.Med.
+15:93.(Abstr.)
+3.Jose,A.D.1966.Theeffectofcombined sympathetic
+andparasympathetic blockade onheartrateandcardiac
+function inman.Amer.J.Cardiol. 18:476.
+4.Sarnoff, S.J.,andJ.H.Mitchell. 1962.Controlofthe
+function oftheheart.InHandbook ofPhysiology, Sec-
+tion2.Vol.1.W.F.Hamilton andP.Dow,editors.
+American Physiological Society, Washington, D.C.
+490.
+5.Rushmer, R.F.1962.Effectsofnervestimulation and
+hormones ontheheart;theroleoftheheartingen-
+eralcirculatory regulation. InHandbook ofPhysiology,
+section2.Vol.1.W.F.Hamilton andP.Dow,editors.
+American Physiological Society, Washington, D.C.533.
+6.Crawford, J.H.1923.Theinfluence ofthevagusonthe
+heartrate.J.Pharmacol. Exp.Ther.22:1.
+7.Braunwald, E.,C.A.Chidsey, D.C.Harrison, T.E.
+Gaffney, andR.L.Kahler. 1963.Studiesonthefunc-
+tionoftheadrenergic nerveendings intheheart.Cir-
+culation. 28:958.
+8.Black,J.W.,W.A.M.Duncan, andR.G.Shanks.
+1965.Comparison ofsomeproperties ofpronethalol and
+propranolol. Brit.J.Pharmacol. 25:577.
+9.Stephen, S.A.1966.Unwanted effectsofpropranolol.
+Amer.J.Cardiol. 18:463.
+10.Jose,A.D.,andF.Stitt.1967.Cardiac function after
+combined beta-adrenergic andcholinergic blockade. Re-
+lationship ofintrinsic ratetocontractile forceofthe
+heartindogs.Circ.Res.21(Suppl. 3):231.
+11.Jose,A.D.,C.J.McGaff, andW.R.Milnor. 1960.
+Thevalueofdyeinjections intheassessment ofpa-
+tientswithmitralandaorticvalvediseasebyleftheart
+catheterization. Amer.HeartJ.60:408.
+12.Levine,H.J.,W.A.Neill,R.J.Wagman, N.Krasnow,
+andR.Gorlin.1962.Theeffectofexercise onmeanleft
+ventricular ejection rateinman.J.Clin.Invest.41:1050.
+13.Lewis,B.M.,H.E.J.Houssay, F.W.Haynes, andL.
+Dexter.1953.Thedynamics ofbothrightandleftven-
+triclesatrestandduringexercise inpatients with
+heartfailure.Circ.Res.1:312.
+14.Harvey, R.M.,W.M.Smith,J.0.Parker, andM.I.
+Ferrer. 1962.Theresponse oftheabnormal heartto
+exercise. Circulation. 26:341.
+15.Robinson, B.F.,S.E.Epstein, G.D.Beiser,andE.
+Braunwald. 1966.Controlofheartratebytheautonomic
+nervous system: studiesinmanontheinterrelation be-
+tweenbaroreceptor mechanisms andexercise. Circ.Res.
+-19:400.
+16.Shanks, R.G.1966.Thepharmacology ofbeta-sym-
+patheticblockade. Amer.J.Cardiol. 18:308.
+17.Lewis,T.,A.N.Drury,A.M.Wedd,andC.C.
+Iliescu.1921.Atropine andstrophanthin. Heart.9:21.
+2030 A.D.JoseandR.R.Taylor
+
+18.Chamberlain, D.A.,andP.Turner. 1967.Effectsof
+atropine onheartrateinhealthy men.Lancet. 2:12.
+19.Eger,E.I.1962.Atropine, scopolamine andrelated
+compounds. Anesthesiology. 23:365.
+20.Atanackovic, D.,andM.H.Alper.1965.Beta-blocking
+actionsofpropranolol intheisolated mammalian heart.
+Fed.Proc.24:713.
+21.Shanks, R.G.1966.Theeffectofpropranolol onthe
+cardiovascular responses toisoprenaline, adrenaline, and
+noradrenaline intheanaesthetized dog.Brit.J.Phar-
+macol.26:322.
+22.Flacke,J.W.,P.F.Osgood, andH.H.Bendixen. 1967.
+Propranolol andisoproterenol indogsdeprived ofsym-
+pathetic nerveactivity. J.Pharmacol. Exp.Ther.158:
+519.
+23.Ross,J.,andE.Braunwald. 1964.Thestudyofleft
+ventricular function inmanbyincreasing resistance to
+ventricular ejection withangiotensin. Circulation. 29:
+739.
+24.Tsakiris, A.G.,W.Rutishauser, N.Banchero, D.E.
+Donald, andE.H.Wood.1964.Effectsofchanges in
+peripheral vascular resistance oncardiacperformance innormal andcardiac denervated dogsstudied without
+thoracotomy. Physiologist. 7:272.(Abstr.)
+25.Wiggers, C.J.1949.Physiology inHealthandDisease.
+HenryKempton, London. 5thedition.58.
+26.Wollenberger, A.1947.Ontheenergy-rich phosphate
+supplyofthefailingheart.Amer.J.Physiol. 150:733.
+27.Webb,J.L.1950.Theactionsofmetabolic substrates
+andinhibitors ontherabbitauricle. Brit.J.Pharma-
+col.5:87.
+28.Gardner, E.A.,.andA.Farah.1954.Theactionofsome
+enzymeinhibitors ontheisolatedrabbitauricle.J.Phar-
+macol.Exp.Ther.111:255.
+29.Jose,A.D.,andF.Stitt.1969.Theeffectsofhypoxia
+andmetabolic inhibitors ontheintrinsic heartrateand
+myocardial contractility indogs.Circ.Res.25:53.
+30.Shamroth, L.1966.Immediate effectsofintravenous
+propranolol onvarious cardiacarrhythmias. Amer.J.
+Cardiol. 18:308.
+31.Jose,A.D.,andD.Collison. 1969.Thenormalrange
+anddeterminants oftheintrinsic heartrateinman.
+Cardiovasc. Res.Inpress.
+Intrinsic Myocardial Function inMan 2031
+
